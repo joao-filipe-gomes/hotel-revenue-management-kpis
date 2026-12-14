@@ -1,4 +1,4 @@
-# Hotel Revenue Management KPIs
+<img src="assets/banner.png" alt="Hotel Revenue Management KPIs" width="100%">
 
 A short, practical reference to the core revenue management KPIs used in hotels, with a worked example. It is the free companion to the **Hotel KPI Lab** pack (PDF guide + Excel calculator, English and Portuguese).
 
